@@ -1,0 +1,11 @@
+{
+  "name": "repo-social-preview",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "repo-social-preview",
+      "source": "./",
+      "description": "Social preview card generator skill and CLI"
+    }
+  ]
+}
